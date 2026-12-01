@@ -1,7 +1,7 @@
-
 .navbar {
   background-color: #333;
   font-size: 1.2em;
+  padding: 1em;
   text-align: center;
   position: fixed;
   top: 0;
@@ -15,16 +15,15 @@
   padding: 0;
 }
 
-.navbar li {
+.navbar ul li {
   display: inline;
   margin: 0 1em;
 }
 
-.navbar a {
+.navbar ul li a {
   color: #fff;
   text-decoration: none;
 }
-
 
 .main-content {
   padding-top: 5em;
@@ -32,6 +31,21 @@
 
 .main-content section {
   margin-bottom: 2em;
+}
+
+section {
+  padding: 2em 1em;
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.5em;
+}
+
+#home p {
+  font-size: 1.2em;
+  color: #666;
 }
 
 .main-content h1 {
@@ -51,12 +65,13 @@
 }
 
 .portfolio-item {
-  border: 1px solid #ccc;
+  background-color: #fff;
+  border: 1px solid #ddd;
   padding: 1em;
   margin: 1em;
   box-sizing: border-box;
   width: 30%;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s;
 }
 
@@ -71,6 +86,13 @@
 
 .portfolio-item img {
   width: 100%;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-item h3 {
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: bold;
 }
 
 .portfolio-item:hover {
